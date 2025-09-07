@@ -24,3 +24,8 @@ dist-ssr
 *.sln
 *.sw?
 
+# Firebase config files
+/src/firebase*.js
+/src/firebase.js
+/src/firebase.prod.js
+/src/firebase.dev.js
