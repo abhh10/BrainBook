@@ -28,3 +28,4 @@ dist-ssr
 /src/firebase.js 
 /src/firebase.prod.js 
 /src/firebase.dev.js
+.env # make sure .env is ignored
