@@ -1,6 +1,7 @@
 import { Routes, Route, Navigate } from 'react-router-dom'
 import Login from './Login'
 import Home from './Home'
+import Query from './query'
 import { useAuth } from './AuthContext'
 
 function App() {
